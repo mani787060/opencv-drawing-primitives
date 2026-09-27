@@ -44,7 +44,7 @@ Key concepts include:
 The general workflow followed in the notebook is:
 
 1. Import the required libraries.
-2. Load the `cat pic.jpg` image.
+2. Load the `cat pic.jpg` image. 
 3. Define the required coordinates and drawing parameters.
 4. Apply drawing operations using OpenCV.
 5. Display the modified image.
